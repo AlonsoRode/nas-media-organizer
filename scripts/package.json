@@ -1,0 +1,16 @@
+{
+  "name": "nas-media-organizer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated TV/Anime/Movie media season organizer, Special/OVA semantic matcher, and nested subtitle aligner for Local/NAS (PT hardlink safe) and 115/Baidu/Quark Cloud Drive via TMDB.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "chrome": "node organizer.mjs --launch-chrome",
+    "plan": "node organizer.mjs --dry-run",
+    "apply": "node organizer.mjs --execute",
+    "test": "node --test test/matcher.test.mjs test/cli.test.mjs"
+  }
+}
